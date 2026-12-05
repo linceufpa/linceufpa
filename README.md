@@ -25,9 +25,9 @@ computacional.
 
 ## Projetos
 
-| | Repositório | |
+| | Projeto | |
 |:---:|---|---|
-| <img src="imagens/microrrede.svg" width="36"> | [**MicroRede**](https://github.com/linceufpa/MicroRede) | O Campus de Tucuruí como microrrede: dados, modelos, otimização e controle para gestão de energia. |
+| <img src="imagens/microrrede.svg" width="36"> | [**MicroRede**](https://linceufpa.github.io/Projetos/MicroRede/apresentacao.html) | O Campus de Tucuruí como microrrede: dados, modelos, otimização e controle para gestão de energia ([apresentação](https://linceufpa.github.io/Projetos/MicroRede/apresentacao.html)). |
 | <img src="imagens/controle.svg" width="36"> | [**Projeto-Aeropendulo**](https://github.com/linceufpa/Projeto-Aeropendulo) | Bancada didática: identificação de um modelo linear do aeropêndulo. |
 | <img src="imagens/controle.svg" width="36"> | [**LaboratorioControle**](https://github.com/linceufpa/LaboratorioControle) | Códigos e documentos da disciplina de Laboratório de Controle. |
 | <img src="imagens/embarcado.svg" width="36"> | [**Prototipo-ModuloImpressao**](https://github.com/linceufpa/Prototipo-ModuloImpressao) | Bancada de controle de trilho de impressora. |
