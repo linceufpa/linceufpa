@@ -1,16 +1,42 @@
-### Hi there 👋
+<p align="center">
+  <img src="imagens/avatar.png" width="120" alt="LINCE">
+</p>
 
-<!--
-**linceufpa/linceufpa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">LINCE</h1>
+<p align="center"><b>Laboratório de Inteligência, Controle e Eletrônica</b><br>
+Faculdade de Engenharia Elétrica · UFPA · Campus de Tucuruí</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://linceufpa.github.io">Site</a> ·
+  <a href="https://linceufpa.github.io/Pesquisadores/">Pesquisadores</a> ·
+  <a href="https://linceufpa.github.io/Projetos/">Projetos</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+Pesquisa, ensino e desenvolvimento em sistemas de controle, eletrônica de potência e inteligência
+computacional.
+
+| | |
+|:---:|---|
+| <img src="imagens/inteligencia.svg" width="44"> | **Inteligência**: aprendizagem de máquina e métodos baseados em dados para modelar, prever e decidir. |
+| <img src="imagens/controle.svg" width="44"> | **Controle**: identificação de sistemas, controle preditivo e controle baseado em dados. |
+| <img src="imagens/eletronica.svg" width="44"> | **Eletrônica**: conversores e inversores de potência com controle digital embarcado. |
+
+## Projetos
+
+| | Repositório | |
+|:---:|---|---|
+| <img src="imagens/microrrede.svg" width="36"> | [**MicroRede**](https://github.com/linceufpa/MicroRede) | O Campus de Tucuruí como microrrede: dados, modelos, otimização e controle para gestão de energia. |
+| <img src="imagens/controle.svg" width="36"> | [**Projeto-Aeropendulo**](https://github.com/linceufpa/Projeto-Aeropendulo) | Bancada didática: identificação de um modelo linear do aeropêndulo. |
+| <img src="imagens/controle.svg" width="36"> | [**LaboratorioControle**](https://github.com/linceufpa/LaboratorioControle) | Códigos e documentos da disciplina de Laboratório de Controle. |
+| <img src="imagens/embarcado.svg" width="36"> | [**Prototipo-ModuloImpressao**](https://github.com/linceufpa/Prototipo-ModuloImpressao) | Bancada de controle de trilho de impressora. |
+| 🌐 | [**linceufpa.github.io**](https://github.com/linceufpa/linceufpa.github.io) | Código do site do laboratório (Quarto). |
+
+## Equipe
+
+- **Professores:** Prof. Dr. [Raphael Barros Teixeira](https://raphateixeira.github.io/) · Prof. Dr. Cleison Daniel Silva
+- **Graduação:** Alessandra Gabrielly Costa de Sousa · Kauã dos Santos Oliveira · Luiz Felipe Souza de Lima Silva
+- **Mestrado ([PPCA](https://www.ppca.propesp.ufpa.br/index.php/br/)):** Oséias Dias de Farias
+
+<sub>UFPA · CAMTUC · FEE — Tucuruí, Pará</sub>
