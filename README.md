@@ -28,6 +28,8 @@ computacional.
 | | Projeto | |
 |:---:|---|---|
 | <img src="imagens/microrrede.svg" width="36"> | [**MicroRede**](https://linceufpa.github.io/Projetos/MicroRede/apresentacao.html) | O Campus de Tucuruí como microrrede: dados, modelos, otimização e controle para gestão de energia ([apresentação](https://linceufpa.github.io/Projetos/MicroRede/apresentacao.html)). |
+| <img src="imagens/controle.svg" width="36"> | **IdentificacaoJusante** 🔒 | Previsão do nível de jusante da UHE Tucuruí por identificação de sistemas e controle preditivo (MPC). |
+| <img src="imagens/inteligencia.svg" width="36"> | **ImputacaoInsolacao** 🔒 | Imputação de séries mensais de insolação por modelos no espaço de estados (Kalman), para planejamento fotovoltaico. |
 | <img src="imagens/controle.svg" width="36"> | [**Projeto-Aeropendulo**](https://github.com/linceufpa/Projeto-Aeropendulo) | Bancada didática: identificação de um modelo linear do aeropêndulo. |
 | <img src="imagens/controle.svg" width="36"> | [**LaboratorioControle**](https://github.com/linceufpa/LaboratorioControle) | Códigos e documentos da disciplina de Laboratório de Controle. |
 | <img src="imagens/embarcado.svg" width="36"> | [**Prototipo-ModuloImpressao**](https://github.com/linceufpa/Prototipo-ModuloImpressao) | Bancada de controle de trilho de impressora. |
@@ -38,5 +40,6 @@ computacional.
 - **Professores:** Prof. Dr. [Raphael Barros Teixeira](https://raphateixeira.github.io/) · Prof. Dr. Cleison Daniel Silva
 - **Graduação:** Alessandra Gabrielly Costa de Sousa · Kauã dos Santos Oliveira · Luiz Felipe Souza de Lima Silva
 - **Mestrado ([PPCA](https://www.ppca.propesp.ufpa.br/index.php/br/)):** Oséias Dias de Farias
+- **Egressos:** Wanderley Pereira dos Santos (mestrado, 2026) · Diego Guimarães dos Santos (TCC, 2026)
 
 <sub>UFPA · CAMTUC · FEE — Tucuruí, Pará</sub>
