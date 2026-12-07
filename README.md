@@ -36,6 +36,7 @@ computacional.
 | <img src="imagens/controle.svg" width="36"> | [**Projeto-Aeropendulo**](https://github.com/linceufpa/Projeto-Aeropendulo) | Bancada didática: identificação de um modelo linear do aeropêndulo. |
 | <img src="imagens/controle.svg" width="36"> | [**LaboratorioControle**](https://github.com/linceufpa/LaboratorioControle) | Códigos e documentos da disciplina de Laboratório de Controle. |
 | <img src="imagens/embarcado.svg" width="36"> | [**Prototipo-ModuloImpressao**](https://github.com/linceufpa/Prototipo-ModuloImpressao) | Bancada de controle de trilho de impressora. |
+| <img src="imagens/embarcado.svg" width="36"> | **PlataformaLINCE** 🔒 | Em concepção: LaunchPad própria e módulos BoosterPack (gate driver, sensores, cargas, filtros). |
 | <img src="imagens/inteligencia.svg" width="36"> | [**AnaliseDGA**](https://linceufpa.github.io/AnaliseDGA/) | Mestrado (2024): diagnóstico de transformadores por análise de gases dissolvidos. |
 | <img src="imagens/inteligencia.svg" width="36"> | [**DiagnosticoMalaria**](https://linceufpa.github.io/DiagnosticoMalaria/) | Mestrado (2026): detecção de malária por redes convolucionais. |
 | <img src="imagens/controle.svg" width="36"> | [**PIDAlgoritmoGenetico**](https://linceufpa.github.io/PIDAlgoritmoGenetico/) | TCC (2023): sintonia de PID por algoritmos genéticos. |
